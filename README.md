@@ -139,6 +139,6 @@ This project is open source and is distributed under the **Apache 2.0** license.
 
 ## Author and Acknowledgements
 
-Author: Junliang Li
+Author: Junliang Li   
 Email: 940747544@qq.com
 
